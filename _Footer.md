@@ -1,1 +1,1 @@
-my custom footer
+Pour en savoir plus sur la Sumobot c'est [ici](https://www.esieespace.fr/sumobot-challenge/)
